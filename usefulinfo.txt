@@ -1,0 +1,30 @@
+Folder structure now is 
+
+/admin
+   dashboard
+   users
+   products
+
+/seller
+   dashboard
+   products
+   orders
+
+/customer
+   orders
+   wishlist
+   cart
+
+/profile
+
+-----SELLER DASHBOARD-------
+
+1. Seller Dashboard Layout
+2. Product Database Schema
+3. Add Product
+4. Cloudinary Upload
+5. Product Listing
+6. Edit Product
+7. Delete Product
+8. Inventory Management
+9. Seller Analytics
